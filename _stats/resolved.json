@@ -1,0 +1,18 @@
+{
+  "django__django-10097": true,
+  "django__django-12155": true,
+  "django__django-13386": true,
+  "django__django-14558": true,
+  "django__django-14855": true,
+  "django__django-15902": true,
+  "django__django-7530": true,
+  "django__django-9003": true,
+  "psf__requests-863": true,
+  "pydata__xarray-5731": true,
+  "pydata__xarray-7393": true,
+  "pytest-dev__pytest-8399": true,
+  "sphinx-doc__sphinx-10048": true,
+  "sphinx-doc__sphinx-8509": true,
+  "sympy__sympy-15809": true,
+  "sympy__sympy-24152": true
+}
